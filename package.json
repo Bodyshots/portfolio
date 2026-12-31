@@ -10,7 +10,7 @@
     "@react-three/fiber": "^9.8.2",
     "@supabase/supabase-js": "^2.121.0",
     "@tailwindcss/vite": "^4.3.5",
-    "@tanstack/react-query": "^5.108.11",
+    "@tanstack/react-query": "^5.109.0",
     "@teispace/next-themes": "^3.1.2",
     "@types/three": "^0.188.0",
     "clsx": "^2.1.1",
